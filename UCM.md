@@ -75,7 +75,7 @@ MCU.period: float // Inverted time of frequency
 
 ### Methods
 ```js
-MCU.getPositionAtTime(time: float) -> float  
+MCU.getPositionAtTime(time: float) -> Vector2  
 MCU.getSpaceAtTime(time: float) -> float  
 MCU.getAngleAtTime(time: float) -> float
 MCU.plot(time: float) -> void 
