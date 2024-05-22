@@ -3,6 +3,15 @@ This motion moves on one axis over constant velocity
 
 <img width="400" src="https://i.imgur.com/dhJuqnR.gif">
 
+## Index
+1. [Creating a URM](#Creating-a-URM)
+2. [Plotting the Motion](#Plotting-the-Motion)
+3. [Displaying Info](#Displaying-info)
+4. [Reference](#Reference)
+   1. [Constructor](#constructor)
+   2. [Properties](#properties)
+   3. [Methods](#methods)
+
 ### Creating a URM
 ```js
 const initialPos = 130 // in meters
@@ -45,7 +54,7 @@ const xPosition = 100
 myMRU.plotOverYRealTime(xPosition, scale )
 ```
 
-### Getting Info
+### Displaying Info
 Before proceeding, keep in mind you could see information on Spanish.
 
 To plot information, you can use the `.debug()` method:
@@ -63,4 +72,29 @@ Finally, you can also display realtime data with the `.debugRealTime()` method. 
 const windowPosition = Vector2.new(20, 75)
 myMRU.debugRealTime(windowPosition)
 ```
-![](https://i.imgur.com/vPr3sjf.png)
+![](https://i.imgur.com/vPr3sjf.png)  
+### Reference
+You want raw info huh? 
+
+#### Constructor
+```js
+constructor MRU(initialPos: float, velocity: float)
+```
+
+#### Properties
+```js
+MRU.initialPos: float // Initial position 
+MRU.velocity: float // Velocity of the Motion 
+```
+
+#### Methods
+```js
+MRU.getPositionAtTime(time: float) -> float  
+MRU.getTimeAtPos(pos: float) -> float  
+MRU.plotOverX(time: float, y?: float) -> void  
+MRU.plotOverY(time: float, x?: float) -> void 
+MRU.plotOverXRealTime(y?: float, scale?: float) -> void 
+MRU.plotOverYRealTime(x?: float, scale?: float) -> void
+MRU.debug(pos?: Vector2) -> void
+MRU.debugRealTime(pos?: Vector2) -> void
+```
