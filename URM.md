@@ -12,7 +12,7 @@ This motion moves on one axis over constant velocity
    2. [Properties](#properties)
    3. [Methods](#methods)
 
-### Creating a URM
+## Creating a URM
 ```js
 const initialPos = 130 // in meters
 const velocity = 30 // in meters/second
@@ -20,7 +20,7 @@ const velocity = 30 // in meters/second
 const myMRU = new MRU(initialPos , velocity)
 ```
 
-### Plotting the Motion
+## Plotting the Motion
 Remember that the URM can only be applied to one axis, Y or X.
 
 You can plot the movement on a specific moment
@@ -54,7 +54,7 @@ const xPosition = 100
 myMRU.plotOverYRealTime(xPosition, scale )
 ```
 
-### Displaying Info
+## Displaying Info
 Before proceeding, keep in mind you could see information on Spanish.
 
 To plot information, you can use the `.debug()` method:
@@ -73,21 +73,21 @@ const windowPosition = Vector2.new(20, 75)
 myMRU.debugRealTime(windowPosition)
 ```
 ![](https://i.imgur.com/vPr3sjf.png)  
-### Reference
+## Reference
 You want raw info huh? 
 
-#### Constructor
+### Constructor
 ```js
 constructor MRU(initialPos: float, velocity: float)
 ```
 
-#### Properties
+### Properties
 ```js
 MRU.initialPos: float // Initial position 
 MRU.velocity: float // Velocity of the Motion 
 ```
 
-#### Methods
+### Methods
 ```js
 MRU.getPositionAtTime(time: float) -> float  
 MRU.getTimeAtPos(pos: float) -> float  
